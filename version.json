@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.8.1",
+  "versionCode": 22,
+  "versionName": "2.8.2",
   "apkUrl": "app-debug.apk",
-  "notes": "小修复：更新下载现在有进度条，允许安装未知应用后会自动继续下载；在家优先用局域网更新。"
+  "notes": "小修复：导读重做，人物名字快捷键插入后可以立刻撤回，更新日志加日期，并清理旧界面残留。"
 }

@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/icon.png" width="96" alt="烘焙坊图标">
+  <img src="https://dingxiaoting219.github.io/bakery/docs/icon.png" width="96" alt="烘焙坊图标">
 </p>
 
 <h1 align="center">烘焙坊</h1>
 
 <p align="center">
-  <b>一个安静的中文写作 App。</b><br>
-  写字、每日打卡、专注计时、小票报告，还能整理人物、世界观和剧情便利贴。
+  <b>把写作，放进一个安静的地方。</b><br>
+  一个给中文写作者的小小烘焙坊：写字、每日打卡、专注计时、小票报告，还能整理人物、世界观和剧情便利贴。
 </p>
 
 <p align="center">
@@ -14,18 +14,26 @@
   &nbsp;·&nbsp;
   <a href="https://dingxiaoting219.github.io/bakery/">分享页</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/dingxiaoting219/bakery">GitHub 仓库</a>
+  <a href="https://github.com/dingxiaoting219/bakery/releases/latest">Releases</a>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/home.png" width="280" alt="烘焙坊首页">
+  <img src="https://dingxiaoting219.github.io/bakery/docs/screenshots/home.png" width="280" alt="烘焙坊首页">
 </p>
 
-## 它是什么
+## 写在前面
 
-烘焙坊是一个给中文写作者用的 Android 小工具。它不登录、不联网写作，书稿和设置都保存在手机里；主要想解决的是：写东西、看每天写了多少、专注一下、回头看看自己的进度。
+这里没有排行榜，也没有催更；它不会在你停笔的时候催你回来。
 
-这个仓库是烘焙坊的**下载与更新仓库**：安装包、下载页和更新清单都在这里。想直接使用的话，请从上面的分享页下载。
+你带着今天的心情进来，把想写的东西放进烤盘，剩下的它会替你收好。写完之后，会有一张小票：今天写了多少字、在炉子里待了多久、有没有走神，最后是那句「今天也辛苦了，欢迎下次光临」。
+
+书稿只留在你的手机里。不登录，不联网写作，也没有账号。
+
+## 写给谁
+
+写给在深夜想留下一点什么的人，写给写小说、写随笔、写同人的人，也写给只是想让今天被记住的人。
+
+不需要每天写很多，也不用写得很好。能坐下来写一会儿，就已经很好了。
 
 ## 它能做什么
 
@@ -40,15 +48,15 @@
 
 | 写作 | 配方 |
 |:---:|:---:|
-| <img src="docs/screenshots/writing.png" width="260" alt="写作页"> | <img src="docs/screenshots/recipe.png" width="260" alt="配方页"> |
+| <img src="https://dingxiaoting219.github.io/bakery/docs/screenshots/writing.png" width="260" alt="写作页"> | <img src="https://dingxiaoting219.github.io/bakery/docs/screenshots/recipe.png" width="260" alt="配方页"> |
 | **专注** | **小票报告** |
-| <img src="docs/screenshots/focus.png" width="260" alt="专注页"> | <img src="docs/screenshots/report.png" width="260" alt="小票报告"> |
+| <img src="https://dingxiaoting219.github.io/bakery/docs/screenshots/focus.png" width="260" alt="专注页"> | <img src="https://dingxiaoting219.github.io/bakery/docs/screenshots/report.png" width="260" alt="小票报告"> |
 
 ## 下载与安装
 
-- 最新版本：**v2.8.1**
+- 最新版本：**v2.8.2**
 - 系统要求：Android 8.0 及以上
-- 安装包大小：约 4.6 MB
+- 安装包大小：约 4.9 MB
 - 下载地址：[https://dingxiaoting219.github.io/bakery/](https://dingxiaoting219.github.io/bakery/)
 - 也可以在 [Releases](https://github.com/dingxiaoting219/bakery/releases/latest) 直接下载 APK
 
@@ -56,13 +64,9 @@
 
 ## 自动更新
 
-在 App 的 **我的 → 检查更新** 里可以直接检查版本：
+在 App 的 **我的 → 检查更新** 里可以直接检查版本。有新版本时会显示下载进度和已下载大小，下载完成后调起系统安装器。
 
-1. 优先读取同一局域网里电脑上的更新清单；
-2. 连不上时读取 GitHub 分享页上的 `version.json`；
-3. 有新版本会显示下载进度，下载完成之后调起系统安装器。
-
-如果软件提示需要“允许安装未知应用”，授权后回到软件会自动继续下载。分享给别人时，对方不需要在你的电脑旁边，走的是 GitHub 分享页。
+如果软件提示需要“允许安装未知应用”，授权后回到软件会自动继续下载。分享给别人时，对方打开上面的分享页就能下载，不需要你的电脑也在旁边。
 
 ## 隐私
 

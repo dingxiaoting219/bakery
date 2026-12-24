@@ -33,6 +33,9 @@ a{color:inherit}
 h1{font-size:clamp(30px,5vw,44px);line-height:1.25;margin:0 0 16px;color:#4a3f3b;letter-spacing:.5px}
 h1 em{font-style:normal;color:var(--pink-d)}
 .lead{font-size:15px;line-height:1.95;color:#85736c;margin:0;max-width:520px}
+.story{padding:28px 0 4px;text-align:center}
+.story p{font-size:14px;line-height:2;color:var(--ink2);margin:0 0 4px}
+.story .story-quote{font-size:16px;color:var(--pink-d);margin-top:12px;letter-spacing:1px}
 .ver-badge{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:#fff;border:1px solid var(--line);
   border-radius:999px;padding:8px 14px;font-size:12px;color:var(--ink2);box-shadow:0 6px 16px rgba(190,150,160,.1)}
 .ver-badge b{color:var(--pink-d)}
@@ -99,8 +102,8 @@ footer a{text-decoration:none;color:#8a5d6d}
         <div><div class="brand-top">烘焙坊</div><div class="brand-sub">BAKERY</div></div>
       </div>
       <h1>把写作，<br>放进一个<em>安静的地方</em>。</h1>
-      <p class="lead">一个 Android 中文写作 App：写字、每日打卡、专注计时、小票报告，还能整理人物、世界观和剧情便利贴。</p>
-      <div class="ver-badge"><b>v2.8.1</b><span>更新优化</span><span>·</span><span>Android 8.0+</span><span>·</span><span>约 4.6 MB</span></div>
+      <p class="lead">一个给中文写作者的小小烘焙坊。没有排行榜，也没有催更；写你想写的，剩下的它会替你收好。</p>
+      <div class="ver-badge"><b>v2.8.2</b><span>更新说明</span><span>·</span><span>Android 8.0+</span><span>·</span><span>约 4.9 MB</span></div>
       <div class="actions">
         <a class="btn" href="app-debug.apk">下载 Android 版</a>
         <a class="ghost" href="https://github.com/dingxiaoting219/bakery">GitHub 仓库</a>
@@ -110,15 +113,21 @@ footer a{text-decoration:none;color:#8a5d6d}
     <div class="phone"><img src="docs/screenshots/home.png" alt="烘焙坊首页"></div>
   </header>
 
+  <section class="story">
+    <p>写给在深夜里想留下一点什么的人。</p>
+    <p>不用每天写很多，也不用写得很好。能坐下来写一会儿，就已经很好了。</p>
+    <p class="story-quote">今天也辛苦了，欢迎下次光临。</p>
+  </section>
+
   <section>
-    <h2>它是做什么的</h2>
+    <h2>它会在你今天想写的时候，安静地接住你。</h2>
     <div class="feature-grid">
-      <article class="feature"><h3>离线写作</h3><p>自动保存、字数统计、撤回重做、查找替换，专注模式也能继续写。</p></article>
-      <article class="feature"><h3>每日打卡</h3><p>日历记录每天的字数，顶部可以管理打卡记录，小票累计跟打卡联动。</p></article>
-      <article class="feature"><h3>专注计时</h3><p>专注、小憩、长休三种甜甜圈倒计时，可以调时长、白噪音和结束响铃。</p></article>
-      <article class="feature"><h3>小票报告</h3><p>把今日码字、累计出炉、在炉时间、走神次数和连续写作打成一张小票。</p></article>
-      <article class="feature"><h3>故事配方</h3><p>大纲便利贴、人物档案、世界观放在一起，可以导出 TXT 或长图。</p></article>
-      <article class="feature"><h3>本地保存</h3><p>书稿和设置都在手机里，不需要登录，也不会自动上传到云端。</p></article>
+      <article class="feature"><h3>离线写作</h3><p>打开就能写，字会自己存好。写累了，去小票上看看今天。</p></article>
+      <article class="feature"><h3>每日打卡</h3><p>一天一天把写过的字收进日历，回头能看见自己走了多远。</p></article>
+      <article class="feature"><h3>专注计时</h3><p>一个甜甜圈钟，专注一会儿，休息一会儿。</p></article>
+      <article class="feature"><h3>小票报告</h3><p>写完之后，打印机吐出一张小票：今天也辛苦了。</p></article>
+      <article class="feature"><h3>故事配方</h3><p>人物、世界观和剧情便利贴，像配方纸一样收在一起。</p></article>
+      <article class="feature"><h3>本地保存</h3><p>书稿只留在手机里。不登录，也不会上传。</p></article>
     </div>
   </section>
 
@@ -133,14 +142,16 @@ footer a{text-decoration:none;color:#8a5d6d}
   </section>
 
   <section>
-    <h2>v2.8.1 小修复</h2>
+    <h2>v2.8.2 小修复</h2>
     <div class="update-box">
       <ul>
-        <li>更新下载会显示进度条、百分比和已下载大小。</li>
-        <li>需要允许安装未知应用时，会明确提示；授权后回到软件会自动继续。</li>
-        <li>在家优先用局域网更新，出门或分享给别人时再走 GitHub 分享页。</li>
+        <li>新手导读重写成带索引的说明书，想了解哪一块就点哪一块。</li>
+        <li>人物名字快捷键插入后，撤回键现在可以立刻使用。</li>
+        <li>清掉了旧版人物名横条、旧样式和隐藏的占位元素。</li>
+        <li>更新日志每个版本下面都标了日期。</li>
+        <li>更新下载会显示进度，缺少安装权限时授权后会自动继续。</li>
       </ul>
-      <p class="hash">SHA256: 44ABD15D6A8EA7B15C884B497E4330AE0CBB2AD7B914A40EDFB72C1A5FDC2C19</p>
+      <p class="hash">SHA256: DF482E4D814212741572F0ADFCF565CA04006915A9976DBB46F9303998A96B7C</p>
     </div>
   </section>
 
@@ -153,7 +164,7 @@ footer a{text-decoration:none;color:#8a5d6d}
       </div>
       <div class="note">
         <h3>更新</h3>
-        <p>在 App 的「我的 → 检查更新」里可以直接下载新版。电脑和手机在同一个 Wi-Fi 时会优先走局域网；分享给别人时走 GitHub 分享页。</p>
+        <p>在 App 的「我的 → 检查更新」里可以直接下载新版。有新版本会显示下载进度；分享给别人时，对方打开这一页就能下载。</p>
       </div>
       <div class="note">
         <h3>分享给别人</h3>
