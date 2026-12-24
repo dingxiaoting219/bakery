@@ -50,6 +50,7 @@
 - 系统要求：Android 8.0 及以上
 - 安装包大小：约 4.6 MB
 - 下载地址：[https://dingxiaoting219.github.io/bakery/](https://dingxiaoting219.github.io/bakery/)
+- 也可以在 [Releases](https://github.com/dingxiaoting219/bakery/releases/latest) 直接下载 APK
 
 点下载页上的按钮下载 APK，打开后按系统提示安装。第一次安装需要允许“安装未知应用”，之后的覆盖安装不会丢书稿和设置。
 
