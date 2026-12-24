@@ -54,9 +54,9 @@
 
 ## 下载与安装
 
-- 最新版本：**v2.8.2**
+- 最新版本：**v2.8.7**
 - 系统要求：Android 8.0 及以上
-- 安装包大小：约 4.9 MB
+- 安装包大小：约 4.8 MB
 - 下载地址：[https://dingxiaoting219.github.io/bakery/](https://dingxiaoting219.github.io/bakery/)
 - 也可以在 [Releases](https://github.com/dingxiaoting219/bakery/releases/latest) 直接下载 APK
 
