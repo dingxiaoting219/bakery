@@ -1,32 +1,80 @@
-﻿# 烘焙坊 GitHub Pages 分享包
+<p align="center">
+  <img src="docs/icon.png" width="96" alt="烘焙坊图标">
+</p>
 
-这个文件夹里的三个文件，是给 GitHub Pages 用的：
+<h1 align="center">烘焙坊</h1>
 
-- `index.html`：下载页
-- `app-debug.apk`：安装包
-- `version.json`：更新清单（里面的安装包地址是相对路径）
+<p align="center">
+  <b>一个安静的中文写作 App。</b><br>
+  写字、每日打卡、专注计时、小票报告，还能整理人物、世界观和剧情便利贴。
+</p>
 
-## 第一次上传
+<p align="center">
+  <a href="https://dingxiaoting219.github.io/bakery/"><b>下载 Android 版</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://dingxiaoting219.github.io/bakery/">分享页</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/dingxiaoting219/bakery">GitHub 仓库</a>
+</p>
 
-1. 在 GitHub 新建一个公开仓库，仓库名必须是 **`bakery`**（小写）。
-2. 把本文件夹里的 `index.html`、`app-debug.apk`、`version.json` 上传到仓库根目录。
-3. 打开仓库的 **Settings → Pages**，Source 选 **Deploy from a branch**，Branch 选 **main / (root)**，保存。
-4. 等一两分钟，分享页就是：
+<p align="center">
+  <img src="docs/screenshots/home.png" width="280" alt="烘焙坊首页">
+</p>
 
-   https://dingxiaoting219.github.io/bakery/
+## 它是什么
 
-软件里的「检查更新」会先查：
+烘焙坊是一个给中文写作者用的 Android 小工具。它不登录、不联网写作，书稿和设置都保存在手机里；主要想解决的是：写东西、看每天写了多少、专注一下、回头看看自己的进度。
 
-   https://dingxiaoting219.github.io/bakery/version.json
+这个仓库是烘焙坊的**下载与更新仓库**：安装包、下载页和更新清单都在这里。想直接使用的话，请从上面的分享页下载。
 
-仓库名或 GitHub 用户名如果变了，软件里的地址也要改，需要重新打包。
+## 它能做什么
 
-## 以后发布新版
+- **离线写作**：自动保存、字数统计、撤回和重做、查找替换、专注模式。
+- **每日打卡**：日历记录每天的字数，可以管理某一天或多天的打卡记录。
+- **专注计时**：专注、小憩、长休三种甜甜圈倒计时，可以调时长、白噪音和结束响铃。
+- **小票报告**：今日码字、累计出炉、在炉时间、走神次数和连续写作打成一张小票。
+- **故事配方**：大纲便利贴、人物档案、世界观放在一起，可以导出 TXT 或长图。
+- **离线优先**：书稿、配方、打卡和设置都在手机本地；没有账号系统。
 
-1. 把新的 `app-debug.apk` 覆盖到仓库里的同名文件。
-2. 把 `version.json` 的 `versionCode` 加一，`versionName` 改成新版本号，`notes` 写更新说明。
-3. 下载页 `index.html` 上的版本号和 SHA256 也要改。
-4. 提交后，已经装了 2.8.0 或更新版本的软件就能在「检查更新」里看到下载按钮。
+## 截图
 
-`versionCode` 必须比旧版大，Android 才会接受覆盖安装。
+| 写作 | 配方 |
+|:---:|:---:|
+| <img src="docs/screenshots/writing.png" width="260" alt="写作页"> | <img src="docs/screenshots/recipe.png" width="260" alt="配方页"> |
+| **专注** | **小票报告** |
+| <img src="docs/screenshots/focus.png" width="260" alt="专注页"> | <img src="docs/screenshots/report.png" width="260" alt="小票报告"> |
 
+## 下载与安装
+
+- 最新版本：**v2.8.1**
+- 系统要求：Android 8.0 及以上
+- 安装包大小：约 4.6 MB
+- 下载地址：[https://dingxiaoting219.github.io/bakery/](https://dingxiaoting219.github.io/bakery/)
+
+点下载页上的按钮下载 APK，打开后按系统提示安装。第一次安装需要允许“安装未知应用”，之后的覆盖安装不会丢书稿和设置。
+
+## 自动更新
+
+在 App 的 **我的 → 检查更新** 里可以直接检查版本：
+
+1. 优先读取同一局域网里电脑上的更新清单；
+2. 连不上时读取 GitHub 分享页上的 `version.json`；
+3. 有新版本会显示下载进度，下载完成之后调起系统安装器。
+
+如果软件提示需要“允许安装未知应用”，授权后回到软件会自动继续下载。分享给别人时，对方不需要在你的电脑旁边，走的是 GitHub 分享页。
+
+## 隐私
+
+烘焙坊没有账号，也不会把书稿上传到服务器。写作、打卡、配方、报告和设置都保存在手机本地。只有检查更新时才会访问更新清单和安装包地址。
+
+## 字体
+
+像素字体使用开源的 **缝合像素字体（Fusion Pixel Font）**，遵循 SIL Open Font License 1.1。其余文字使用手机系统自带字体。
+
+## 关于这个仓库
+
+这是烘焙坊的发布与更新仓库。`app-debug.apk` 是 Android 安装包，`version.json` 是软件里的更新清单，`index.html` 是 GitHub Pages 下载页。发布新版的步骤见 [docs/发布新版.md](docs/发布新版.md)。
+
+---
+
+<p align="center"><sub>慢慢写，字会记得你。</sub></p>
